@@ -69,7 +69,7 @@ Selected from Coursera, Udemy and Forage:
 - An Introduction to Programming using Python — University of Leeds
 - Optimization for Decision Making — University of Minnesota
 - Understanding Research Methods — SOAS, University of London
-- Credit Risk Analytics - Career 365 Udemy
+- Credit Risk Analytics — Career 365 Udemy
 - Investment Banking Job Simulation — JPMorgan Chase (Forage)
 ---
  
