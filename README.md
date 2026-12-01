@@ -62,14 +62,14 @@ grounding rules. Replaced a manual read-and-record process.
 Selected from Coursera, Udemy and Forage:
  
 - SQL for Data Science — UC Davis
-- Machine Learning Using SAS Viya — SAS
+- The Data Science Course: Complete Data Science Bootcamp 2025 — Udemy
 - Fundamentals of Big Data — LearnQuest
 - Tableau for Data Visualization and Analysis — LearnKartS
 - The R Programming Starter Course — Microsoft
 - An Introduction to Programming using Python — University of Leeds
 - Optimization for Decision Making — University of Minnesota
 - Understanding Research Methods — SOAS, University of London
-- The Data Science Course: Complete Data Science Bootcamp 2025 — Udemy
+- Credit Risk Analytics - Career 365 Udemy
 - Investment Banking Job Simulation — JPMorgan Chase (Forage)
 ---
  
